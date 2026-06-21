@@ -29,13 +29,10 @@ GPT-3 was used to generate the texts seen on the pages.
 [GPT-3](https://chat.openai.com/)<br>
 
 ### PROJECT PRESENTATION
-You can access our website by clicking [here](https://sciwiki.000webhostapp.com/index.php)
-
-![Initial page](img/pages/initialPage.png)<br>
-![Login page](img/pages/loginPage.png)<br>
-![About the project page](img/pages/aboutPage.png)<br>
-![Categories page](img/pages/categoriesPage.png)<br>
-![Projects page](img/pages/projectsPage.png)<br>
+![Initial page](public/img/pages/initialPage.png)<br>
+![About the project page](public/img/pages/aboutPage.png)<br>
+![Projects page](public/img/pages/projectsPage.png)<br>
+![Login page](public/img/pages/loginPage.png)<br>
 
 Made with ♡ by the lovelaces team.<br>
 Members:
@@ -43,6 +40,3 @@ Members:
 [Janine de França](https://github.com/janinefr),
 [Luana Chacon](https://github.com/lmcca),
 [Maria Eduarda](https://github.com/EduardaBezerra).
-
-
-
